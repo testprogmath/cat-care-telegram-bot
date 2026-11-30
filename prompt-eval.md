@@ -1,4 +1,4 @@
-### Prompt eval: 60 of 60 passed
+### Prompt eval: 61 of 61 passed
 
 | | Case | Message | Why it failed |
 |---|---|---|---|
@@ -42,6 +42,7 @@
 | ✅ | wet Royal Canin Indoor by weight, not the dry one | съел 7 г Royal Canin Indoor, жидкий корм |  |
 | ✅ | dry Royal Canin Hair & Skin Care counted in kibbles of 0.2 g | Съел 35 сухариков Royal Canin Hair & Skin Care |  |
 | ✅ | wet Royal Canin Hair & Skin Care by weight, not the dry one | Съела 46г жидкого корма Royal Canin Skin&Hair Care |  |
+| ✅ | wet Royal Canin Digestive Care counts for Skripa too, not as the dry Hill's i/d | Съела 25г жидкого корма Royal Canin Digestive care |  |
 | ✅ | Miamor VitalDrink is a broth drink, not a Vitakraft snack | выпила 20 мл Miamor Trinkfein VitalDrink mit Gemüse |  |
 | ✅ | wet Purina One Junior by weight, not the dry Purina One | съел 14 г Purina One Kitten с курицей |  |
 | ✅ | the salmon Purina One Junior counts like the chicken one | съела 34 г Purina One Junior с лососем и морковью |  |
@@ -63,4 +64,4 @@
 | ✅ | a brand name stays the brand, not its active substance | нанесла миратаз на правое ушко |  |
 | ✅ | a past dose with a calendar date and time | 04.10 дала в 23:30 миратаз |  |
 
-Commit 2ba7258, 2026-11-30, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/46446763696).
+Commit 9670eba, 2026-11-30, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/46534170614).
