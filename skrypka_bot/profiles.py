@@ -98,6 +98,9 @@ _ROYAL_CANIN_SENSORY = texts.prompt("products/royal-canin-sensory.md")
 _PURINA_ONE = texts.prompt("products/purina-one.md")
 
 
+_ROYAL_CANIN_DIGESTIVE_CARE = texts.prompt("products/royal-canin-digestive-care.md")
+
+
 _ROYAL_CANIN_LIGHT_WEIGHT = texts.prompt("products/royal-canin-light-weight.md")
 
 
@@ -122,6 +125,7 @@ SKRIPA = Profile(
     feeding_field=texts.prompt("skripa/feeding.md"),
     feeding_products=texts.prompt(
         "skripa/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
+        royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
         royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE
     ),
@@ -171,6 +175,7 @@ CHIPUNYA = Profile(
     feeding_field=texts.prompt("chipunya/feeding.md"),
     feeding_products=texts.prompt(
         "chipunya/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
+        royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
         royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE
     ),
