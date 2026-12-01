@@ -241,7 +241,7 @@ def _meds_panel(ax, rows: list, days: list[date]) -> None:
     """One row per drug, a cell on each day it was given with that day's total dose."""
     courses = meds.courses(rows)
     column = {d.isoformat(): i for i, d in enumerate(days)}
-    _panel(ax, "Medications per day", "total dose that day · ×2: given twice · ✓: dose not recorded")
+    _panel(ax, "Medications per day", "total dose that day · ✓: dose not recorded")
     ax.grid(False)
     for row, course in enumerate(courses):
         amounts: dict[int, list[float | None]] = {}
@@ -252,8 +252,7 @@ def _meds_panel(ax, rows: list, days: list[date]) -> None:
             ax.bar(i, 0.76, 0.64, bottom=row - 0.38, color="#E3DEFA", zorder=3)
             if len(days) <= SEGMENT_LABEL_DAYS:
                 total = "✓" if None in doses else f"{sum(doses):g}"
-                times = f"\n×{len(doses)}" if len(doses) > 1 else ""
-                ax.text(i, row, total + times, ha="center", va="center", fontsize=8.5, fontweight="bold",
+                ax.text(i, row, total, ha="center", va="center", fontsize=8.5, fontweight="bold",
                         color=INK, zorder=4)
     ax.set_yticks(range(len(courses)))
     ax.set_yticklabels([meds.NAMES_EN.get(c.drug, c.drug) + (f", {unit}" if (unit := meds.dose_unit(c)) else "") for c in courses])
