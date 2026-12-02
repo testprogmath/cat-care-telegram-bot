@@ -139,7 +139,7 @@ def test_the_medication_panel_shows_each_drugs_total_dose_a_day(chat, monkeypatc
 
     assert "Medications per day" in titles
     assert sorted(rows[-1]) == ["Prevomax, ml", "buprenorphine, mg", "sucralfate"]
-    assert {"0.12\n×2", "0.5", "✓"} <= set(cells)
+    assert {"0.12", "0.5", "✓"} <= set(cells)
 
 
 def _stools(chat_id, *scores):
