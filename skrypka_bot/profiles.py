@@ -107,6 +107,12 @@ _ROYAL_CANIN_LIGHT_WEIGHT = texts.prompt("products/royal-canin-light-weight.md")
 _ROYAL_CANIN_INSTINCTIVE = texts.prompt("products/royal-canin-instinctive.md")
 
 
+_HILLS_ID_WET = texts.prompt("products/hills-id-wet.md")
+
+
+_ROYAL_CANIN_APPETITE_CONTROL = texts.prompt("products/royal-canin-appetite-control.md")
+
+
 _SKRIPA_KCAL_GOAL = _goal("skripa", "KCAL_GOAL", 225)
 
 
@@ -127,7 +133,8 @@ SKRIPA = Profile(
         "skripa/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
         royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
-        royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE
+        royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE,
+        hills_id_wet=_HILLS_ID_WET, royal_canin_appetite_control=_ROYAL_CANIN_APPETITE_CONTROL
     ),
     toilet_notes=texts.prompt("skripa/toilet.md"),
     water_goal_ml=_goal("skripa", "WATER_GOAL_ML", 340),
@@ -177,7 +184,8 @@ CHIPUNYA = Profile(
         "chipunya/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
         royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
-        royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE
+        royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE,
+        hills_id_wet=_HILLS_ID_WET, royal_canin_appetite_control=_ROYAL_CANIN_APPETITE_CONTROL
     ),
     toilet_notes="",
     water_goal_ml=_goal("chipunya", "WATER_GOAL_ML", 340),

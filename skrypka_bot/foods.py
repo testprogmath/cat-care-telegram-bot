@@ -11,6 +11,8 @@ UNNAMED_SNACK = "снек, неизвестно какой"
 UNNAMED = "неизвестно"
 
 _PURINA = r"purina|пурина|путина"
+_HILLS_ZD = r"\bz/?d\b|зет ?ди|food sensitiv"
+_HILLS_ID = r"hill|хилс|\bi/d\b|айди"
 _PRODUCTS: list[tuple[str, str, str | None]] = [
     ("Felix Sensations", r"felix|феликс", r"sensation|сенсейшн|сенсэйшн"),
     ("Felix Heerlijke Reepjes", r"reepjes|streepjes|heerlijke", None),
@@ -22,8 +24,7 @@ _PRODUCTS: list[tuple[str, str, str | None]] = [
     ("Purina One salmon", _PURINA, r"zalm|лосос|залм|salmon"),
     ("Purina One chicken", _PURINA, r"кур|chicken"),
     ("Purina One beef", _PURINA, None),
-    ("Hill's z/d, dry", r"\bz/?d\b|зет ?ди|food sensitiv", None),
-    ("Hill's i/d, dry", r"hill|хилс|\bi/d\b|айди", None),
+    ("Hill's z/d, dry", _HILLS_ZD, None),
     ("Monge", r"monge|монж", None),
     ("Miamor Trinkfein", r"miamor|миамор|trinkfein|тринкфайн|vitaldrink|виталдринк", None),
     ("Vitakraft", r"vitakraft|витакрафт|drink|дринк|liquid snack", None),
@@ -42,6 +43,7 @@ _PRODUCTS: list[tuple[str, str, str | None]] = [
     ("RC Sensory Feel", r"\bfeel\b", None),
     ("RC Sensory", r"sensory|сенсори", None),
     ("RC Sensitivity Control", r"sensitiv|сенситив", None),
+    ("RC Appetite Control", r"appetite control|аппетит ?контрол", None),
     ("RC Sterilised", r"sterili|стерилиз", None),
     ("RC Urinary", r"urinary|уринари", None),
     ("RC Renal", r"renal|ренал", None),
@@ -63,6 +65,9 @@ def product(text: str, liquid: bool | None = None, named: bool = True) -> str:
     if re.search(r"indoor|индор", t):
         wet = liquid if liquid is not None else bool(re.search(r"жидк|влажн|пауч|gravy|подлив|соус", t))
         return "RC Indoor, wet" if wet else "RC Indoor, dry"
+    if re.search(_HILLS_ID, t) and not re.search(_HILLS_ZD, t):
+        wet = liquid if liquid is not None else bool(re.search(r"жидк|влажн|пауч|gravy|подлив|соус|chunks|кусоч", t))
+        return "Hill's i/d, wet" if wet else "Hill's i/d, dry"
     for name, pattern, refine in _PRODUCTS:
         if re.search(pattern, t) and (refine is None or re.search(refine, t)):
             return name
