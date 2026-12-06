@@ -127,6 +127,15 @@
 - description: wet Royal Canin Digestive Care counts for Skripa too, not as the dry Hill's i/d
   vars: {animal: skripa, text: "Съела 25г жидкого корма Royal Canin Digestive care",
          expected: [{type: food, amount_ml: 25, kcal: 19.8, water_fraction: 0.8}]}
+- description: wet Hill's i/d pouch at its label figures, not the dry i/d
+  vars: {animal: skripa, text: "Съела 15 г влажного корма Hill's Prescription Diet i/d Digestive Care с курицей",
+         expected: [{type: food, amount_ml: 15, kcal: 14.2, water_fraction: 0.795}]}
+- description: plain Hills is still the dry i/d after the wet pouch was added
+  vars: {animal: skripa, text: "Съела 10 г Hills",
+         expected: [{type: food, kcal: 39.3}]}
+- description: wet Royal Canin Appetite Control Care at its label figures
+  vars: {animal: chipunya, text: "Съел 38 г влажного корма Royal Canin Appetite Control Care",
+         expected: [{type: food, amount_ml: 38, kcal: 26.4, water_fraction: 0.823}]}
 - description: Miamor VitalDrink is a broth drink, not a Vitakraft snack
   vars: {animal: skripa, text: "выпила 20 мл Miamor Trinkfein VitalDrink mit Gemüse",
          expected: [{type: food, amount_ml: 20, kcal: 2.2, water_fraction: 0.96}]}
