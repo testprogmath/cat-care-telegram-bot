@@ -1,7 +1,8 @@
-### Prompt eval: 61 of 61 passed
+### Prompt eval: 63 of 64 passed
 
 | | Case | Message | Why it failed |
 |---|---|---|---|
+| ❌ | a past dose the owner says was not written down is a late entry | забыла написать: вчера дала серению 6 мг | no event matches {'type': 'medication', 'name': 'серения', 'days_ago': 1}; got [{'type': 'medication', 'name': 'серению', 'dose': '6 мг', 'days_ago': 1, 'description': 'вчера дала серению 6 мг (запись сделана позже)'}] |
 | ✅ | drinking time at the animal's own rate | 51сек пила водичку |  |
 | ✅ | two drinking times are added | Попила водичку 39+40секунд сама |  |
 | ✅ | the other animal's rate | 60 секунд пил водичку |  |
@@ -43,6 +44,9 @@
 | ✅ | dry Royal Canin Hair & Skin Care counted in kibbles of 0.2 g | Съел 35 сухариков Royal Canin Hair & Skin Care |  |
 | ✅ | wet Royal Canin Hair & Skin Care by weight, not the dry one | Съела 46г жидкого корма Royal Canin Skin&Hair Care |  |
 | ✅ | wet Royal Canin Digestive Care counts for Skripa too, not as the dry Hill's i/d | Съела 25г жидкого корма Royal Canin Digestive care |  |
+| ✅ | wet Hill's i/d pouch at its label figures, not the dry i/d | Съела 15 г влажного корма Hill's Prescription Diet i/d Digestive Care с курицей |  |
+| ✅ | plain Hills is still the dry i/d after the wet pouch was added | Съела 10 г Hills |  |
+| ✅ | wet Royal Canin Appetite Control Care at its label figures | Съел 38 г влажного корма Royal Canin Appetite Control Care |  |
 | ✅ | Miamor VitalDrink is a broth drink, not a Vitakraft snack | выпила 20 мл Miamor Trinkfein VitalDrink mit Gemüse |  |
 | ✅ | wet Purina One Junior by weight, not the dry Purina One | съел 14 г Purina One Kitten с курицей |  |
 | ✅ | the salmon Purina One Junior counts like the chicken one | съела 34 г Purina One Junior с лососем и морковью |  |
@@ -60,8 +64,7 @@
 | ✅ | a past dose only mentioned is not recorded | вчера дала серению |  |
 | ✅ | medication history is not recorded | последняя доза была в четверг |  |
 | ✅ | a past dose with its time is a late entry | вчера в 23:30 дала серению 6 мг |  |
-| ✅ | a past dose the owner says was not written down is a late entry | забыла написать: вчера дала серению 6 мг |  |
 | ✅ | a brand name stays the brand, not its active substance | нанесла миратаз на правое ушко |  |
 | ✅ | a past dose with a calendar date and time | 04.10 дала в 23:30 миратаз |  |
 
-Commit 1e67445, 2026-12-03, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47198535766).
+Commit efb6075, 2026-12-06, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47718489746).
