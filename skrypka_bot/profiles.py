@@ -101,6 +101,9 @@ _PURINA_ONE = texts.prompt("products/purina-one.md")
 _ROYAL_CANIN_DIGESTIVE_CARE = texts.prompt("products/royal-canin-digestive-care.md")
 
 
+_ROYAL_CANIN_KITTEN = texts.prompt("products/royal-canin-kitten.md")
+
+
 _ROYAL_CANIN_LIGHT_WEIGHT = texts.prompt("products/royal-canin-light-weight.md")
 
 
@@ -132,6 +135,7 @@ SKRIPA = Profile(
     feeding_products=texts.prompt(
         "skripa/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
         royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
+        royal_canin_kitten=_ROYAL_CANIN_KITTEN,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
         royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE,
         hills_id_wet=_HILLS_ID_WET, royal_canin_appetite_control=_ROYAL_CANIN_APPETITE_CONTROL
@@ -183,6 +187,7 @@ CHIPUNYA = Profile(
     feeding_products=texts.prompt(
         "chipunya/products.md", royal_canin_sensory=_ROYAL_CANIN_SENSORY,
         royal_canin_digestive_care=_ROYAL_CANIN_DIGESTIVE_CARE,
+        royal_canin_kitten=_ROYAL_CANIN_KITTEN,
         royal_canin_light_weight=_ROYAL_CANIN_LIGHT_WEIGHT,
         royal_canin_instinctive=_ROYAL_CANIN_INSTINCTIVE, purina_one=_PURINA_ONE,
         hills_id_wet=_HILLS_ID_WET, royal_canin_appetite_control=_ROYAL_CANIN_APPETITE_CONTROL
