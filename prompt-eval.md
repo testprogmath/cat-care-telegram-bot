@@ -1,4 +1,4 @@
-### Prompt eval: 64 of 64 passed
+### Prompt eval: 65 of 65 passed
 
 | | Case | Message | Why it failed |
 |---|---|---|---|
@@ -46,6 +46,7 @@
 | ✅ | wet Hill's i/d pouch at its label figures, not the dry i/d | Съела 15 г влажного корма Hill's Prescription Diet i/d Digestive Care с курицей |  |
 | ✅ | plain Hills is still the dry i/d after the wet pouch was added | Съела 10 г Hills |  |
 | ✅ | wet Royal Canin Appetite Control Care at its label figures | Съел 38 г влажного корма Royal Canin Appetite Control Care |  |
+| ✅ | wet Royal Canin Kitten counts for Skripa at its label figures, not left without calories | в 6:30 утра съела 45г жидкого корма Royal Canin Kitten |  |
 | ✅ | Miamor VitalDrink is a broth drink, not a Vitakraft snack | выпила 20 мл Miamor Trinkfein VitalDrink mit Gemüse |  |
 | ✅ | wet Purina One Junior by weight, not the dry Purina One | съел 14 г Purina One Kitten с курицей |  |
 | ✅ | the salmon Purina One Junior counts like the chicken one | съела 34 г Purina One Junior с лососем и морковью |  |
@@ -67,4 +68,4 @@
 | ✅ | a brand name stays the brand, not its active substance | нанесла миратаз на правое ушко |  |
 | ✅ | a past dose with a calendar date and time | 04.10 дала в 23:30 миратаз |  |
 
-Commit efb6075, 2026-12-07, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47848202336).
+Commit 85e24a6, 2026-12-07, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47884057404).
