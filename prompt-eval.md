@@ -1,8 +1,7 @@
-### Prompt eval: 63 of 64 passed
+### Prompt eval: 64 of 64 passed
 
 | | Case | Message | Why it failed |
 |---|---|---|---|
-| ❌ | a past dose the owner says was not written down is a late entry | забыла написать: вчера дала серению 6 мг | no event matches {'type': 'medication', 'name': 'серения', 'days_ago': 1}; got [{'type': 'medication', 'name': 'серению', 'dose': '6 мг', 'days_ago': 1, 'description': 'вчера дала серению 6 мг (запись сделана позже)'}] |
 | ✅ | drinking time at the animal's own rate | 51сек пила водичку |  |
 | ✅ | two drinking times are added | Попила водичку 39+40секунд сама |  |
 | ✅ | the other animal's rate | 60 секунд пил водичку |  |
@@ -64,7 +63,8 @@
 | ✅ | a past dose only mentioned is not recorded | вчера дала серению |  |
 | ✅ | medication history is not recorded | последняя доза была в четверг |  |
 | ✅ | a past dose with its time is a late entry | вчера в 23:30 дала серению 6 мг |  |
+| ✅ | a past dose the owner says was not written down is a late entry | забыла написать: вчера дала серению 6 мг |  |
 | ✅ | a brand name stays the brand, not its active substance | нанесла миратаз на правое ушко |  |
 | ✅ | a past dose with a calendar date and time | 04.10 дала в 23:30 миратаз |  |
 
-Commit efb6075, 2026-12-06, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47718489746).
+Commit efb6075, 2026-12-07, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47848202336).
