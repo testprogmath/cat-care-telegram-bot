@@ -136,6 +136,9 @@
 - description: wet Royal Canin Appetite Control Care at its label figures
   vars: {animal: chipunya, text: "Съел 38 г влажного корма Royal Canin Appetite Control Care",
          expected: [{type: food, amount_ml: 38, kcal: 26.4, water_fraction: 0.823}]}
+- description: wet Royal Canin Kitten counts for Skripa at its label figures, not left without calories
+  vars: {animal: skripa, text: "в 6:30 утра съела 45г жидкого корма Royal Canin Kitten",
+         expected: [{type: food, amount_ml: 45, kcal: 42.8, water_fraction: 0.782}]}
 - description: Miamor VitalDrink is a broth drink, not a Vitakraft snack
   vars: {animal: skripa, text: "выпила 20 мл Miamor Trinkfein VitalDrink mit Gemüse",
          expected: [{type: food, amount_ml: 20, kcal: 2.2, water_fraction: 0.96}]}
