@@ -68,4 +68,4 @@
 | ✅ | a brand name stays the brand, not its active substance | нанесла миратаз на правое ушко |  |
 | ✅ | a past dose with a calendar date and time | 04.10 дала в 23:30 миратаз |  |
 
-Commit 85e24a6, 2026-12-07, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/47884057404).
+Commit e86073b, 2026-12-11, [the run](https://github.com/testprogmath/cat-care-telegram-bot/actions/runs/48874024496).
