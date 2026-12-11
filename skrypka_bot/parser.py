@@ -13,7 +13,7 @@ from .profiles import Profile
 
 logger = logging.getLogger(__name__)
 
-MODEL = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+MODEL = os.environ.get("OPENAI_MODEL", "gpt-6.1-terra")
 
 SYSTEM_PROMPT_TEMPLATE = texts.prompt("system.md")
 CONDENSE_PROMPT = texts.prompt("condense.md")
