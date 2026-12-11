@@ -11,7 +11,7 @@ ignores and deploys leave in place. `.env.example` lists the ones a new install 
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN` | none | from BotFather; the bot does not start without it |
 | `OPENAI_API_KEY` | none | |
-| `OPENAI_MODEL` | `gpt-5-mini` | model used for parsing |
+| `OPENAI_MODEL` | `gpt-6.1-terra` | model used for parsing |
 | `TIMEZONE` | `Europe/Berlin` | the zone the care day and all times are read in |
 | `DAY_START` | `00:00` | where one care day ends and the next begins, and when the daily summary is posted |
 | `DB_PATH` | `data/skrypka.db` | |
