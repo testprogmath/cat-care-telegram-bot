@@ -20,6 +20,9 @@ rate now (#96). The two weighings disagree by more than a scale's error, so the 
 on both rather than on whichever came last. Earlier records keep the volumes they were stored with; only the three weighed drinks were
 corrected to sum to 22 ml.
 
+Chipunya had no rate of his own and drank at the 0.45 ml a second default. On 17.12 the
+family moved him to Skripa's 0.19, and 0.19 became the default for every animal.
+
 ## A pouch that is mostly gravy
 
 Felix Sensations was counted at the whole food's 0.74 kcal/g. Both cats mostly lick its

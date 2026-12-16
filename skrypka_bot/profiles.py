@@ -60,7 +60,7 @@ class Profile:
     kcal_bands: Bands | None = None
     water_bands: Bands | None = None
     tube: Tube | None = None
-    drinking_ml_per_second: float = 0.45
+    drinking_ml_per_second: float = 0.19
 
     def with_goals(self, kcal: float | None = None, water_ml: float | None = None) -> Profile:
         """This animal with the goals a chat set; the goal becomes the bottom of the target band."""
@@ -142,7 +142,6 @@ SKRIPA = Profile(
     ),
     toilet_notes=texts.prompt("skripa/toilet.md"),
     water_goal_ml=_goal("skripa", "WATER_GOAL_ML", 340),
-    drinking_ml_per_second=0.19,
     tube=Tube(
         water_portion_ml=25.0,
         max_feed_ml=float(os.environ.get("TUBE_MAX_SINGLE_ML") or 100),
